@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Full Setup",
+      "type": "shell",
+      "command": "bash run.sh",
+      "windows": { "command": "run.bat" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Streamlit App",
+      "type": "shell",
+      "command": "python run.py app",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run FastAPI Backend",
+      "type": "shell",
+      "command": "python run.py api",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Tests",
+      "type": "shell",
+      "command": "python run.py test",
+      "problemMatcher": []
+    }
+  ]
+}
